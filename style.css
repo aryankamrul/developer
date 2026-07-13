@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar{
+    margin: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar span{
+    color:#f59342;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 34px;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+ .navbar ul a{
+    text-decoration: none;
+    color: black;
+}
+   .a a{
+    color: blue;
+}
+
+section{
+    padding: 40px 8%;
+}
+
+.parent-front{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+    margin: auto;
+}
+.parent-front img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 20px;
+}
+.parent-front p{
+    color: rgb(96, 71, 40);
+    font-size: 20px;
+    max-width: 500px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+.parent-front h1{
+    font-size: 44px;
+    font-weight: bold;
+}
+.parent-front span{
+    color: #5c2f89;
+    
+}
+.common-btn{
+    padding: 10px 40px;
+    background: linear-gradient(to left,#de6d10,#572c09);
+    color: white;
+    border-radius: 12px;
+    border: none;
+}
+.common-btn:hover{
+    color:burlywood;
+}
+.common-bt{
+   padding: 10px 40px;
+    background: linear-gradient(to right,#160d94,#2f1038);
+    color: white;
+    border-radius: 12px;
+    border: none;
+} 
+.common-bt:hover{
+    color: coral;
+}
+.button-group{
+    display: flex;
+    gap: 30px;
+    margin-top: -10px;
+}
+
