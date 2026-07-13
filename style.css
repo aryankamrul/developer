@@ -169,9 +169,8 @@ font-weight: bold;
  }
 /*pricimg card*/
 
-.card-parent{
-    margin: 40px;
-}
+
+
  .parent-card{
     display: grid;
     grid-template-columns: repeat(3,1fr);
@@ -233,16 +232,25 @@ font-weight: bold;
  .web-site{
 
     display: flex;
-    flex-direction:column;
+    
     align-items: center;
     justify-content: center;
     gap: 40px;
     
  }
+   @media(max-width:768px){
+    .web-site{
+        flex-direction: column;
+    }
+   }
+ .right{
+    max-width: 700px;
+ }
  .right img{
     width: 100%;
+    display: block;
     border: 2px solid red;
-    border-radius: 50px;
+    border-radius: 20px;
     object-fit: cover;
     
     
@@ -250,7 +258,7 @@ font-weight: bold;
  
    
  .left{
-    line-height: 1.7;
+    line-height: 1.5;
     height: 400px;
     width: 400px;
     border: 1px solid black;
@@ -278,7 +286,7 @@ font-weight: bold;
     font-size: 24px;
  }
  .left p{
-    font-size: 24;
+    font-size: 24px;
     color:#781c05 ;
  }
  /*footwe*/
