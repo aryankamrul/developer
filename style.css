@@ -68,9 +68,10 @@ section{
     color: white;
     border-radius: 12px;
     border: none;
+    cursor: pointer;
 }
 .common-btn:hover{
-    color:burlywood;
+    color:coral;
 }
 .common-bt{
    padding: 10px 40px;
@@ -78,6 +79,7 @@ section{
     color: white;
     border-radius: 12px;
     border: none;
+    cursor: pointer;
 } 
 .common-bt:hover{
     color: coral;
@@ -88,3 +90,80 @@ section{
     margin-top: -10px;
 }
 
+table{
+    width: 100%;
+    text-align: center;
+}
+table ,td ,th{
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+th{
+    color: #de6d10;
+    padding: 16px;
+    background: #160d94;
+}
+td{
+    font-size: 12px;
+    padding: 16px;
+}
+
+
+
+
+.section{
+    padding: 40px 8%;
+    text-align: center;
+}
+.section .h1{
+    color: #de6d10;
+    font-size: 44px;
+    font-weight: bold;
+    padding: 20px;
+}
+.section .p{
+color: #572c09;
+font-weight: bold;
+    padding-bottom: 20px;
+}
+ .parent img{
+   width: 100%;
+  min-height:100%;
+  display: block;
+  object-fit: cover;
+ }
+ .parent{
+    position: relative;
+ }
+ .first{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    height: 150px;
+ background: #d7aa85;
+   border-radius: 12px;
+   
+   border: 2px solid crimson;
+   position: absolute;
+  bottom: 12px;
+  left: 12px;
+
+ }
+ .second{
+    border-radius: 50%;
+  display:flex;
+  flex-direction: column;
+  border: 2px solid crimson;
+   justify-content:center ;
+   align-items: center;
+    height: 100px;
+    width: 100px;
+    background: #f59342;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    
+ }
